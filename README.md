@@ -12,16 +12,16 @@
 
 ### About me
 
-Student at **42 Barcelona**, in parallel with the **DAM** program at **ITIC BCN**, with a prior technical background as a **Systems & Networks Technician (SMX)** from **EDT BCN**. I mostly work on systems, networking and low-level programming, with a practical, project-first approach over theory for its own sake.
+Software developer in Barcelona. I spot concrete problems and design **the software that solves them**: web applications, data models and embedded systems, from the data model to the interface. I build every day with **AI agents** in my workflow, and study **DAM** at **Institut TIC de Barcelona** and at **42 Barcelona**, on top of a background in **systems & networks (SMX)**.
 
 <br/>
 
 | | |
 |---|---|
 | `EDUCATION` | 42 Barcelona (2026 — present) |
-| `EDUCATION` | Multiplatform App Development (DAM) — ITIC BCN (2026–2029) |
-| `BACKGROUND` | Systems & Networks Technician (SMX) — EDT BCN (2024–2026) |
-| `FOCUS` | Systems & Networking |
+| `EDUCATION` | Multiplatform App Development (DAM) — Institut TIC de Barcelona (2026–2029) |
+| `BACKGROUND` | Systems & Networks Technician (SMX) — Escola del Treball (2024–2026) |
+| `FOCUS` | Web apps · data · embedded hardware |
 | `LOCATION` | Barcelona, Spain |
 
 <br/>
@@ -35,11 +35,20 @@ Student at **42 Barcelona**, in parallel with the **DAM** program at **ITIC BCN*
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-000000?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
+![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/REACT-000000?style=for-the-badge&logo=react&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
+![Three.js](https://img.shields.io/badge/THREE.JS-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
+![Claude Code](https://img.shields.io/badge/CLAUDE_CODE-000000?style=for-the-badge&logo=anthropic&logoColor=white)
 
 <br/>
 
 **CONTACT**
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eta-flame-qgz8fcktoj.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zexu-guo-b4517740a/)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/the_zex.uu/)
 
@@ -58,10 +67,11 @@ Student at **42 Barcelona**, in parallel with the **DAM** program at **ITIC BCN*
 <summary><b>CURRENTLY</b></summary>
 <br/>
 
-- Going through the 42 Barcelona cursus (piscine / common core projects)
-- In parallel, studying the DAM (Multiplatform App Development) program at ITIC BCN
-- Strengthening fundamentals in C, algorithms and data structures
-- Digging into networking, Linux system administration and basic offensive security
+- Building **Clawd**: an ESP32-S3 device that shows what Claude Code is doing in real time and approves its permissions from the desk
+- In my first year of DAM: programming, databases and systems
+- Getting into electronics: ESP32 microcontrollers, touch displays and 3D printing
+- Iterating on two products of my own: a learning platform and an AI video pipeline
+- Competing in hackathons: NASA Space Apps Challenge 2026 and More Than A Hack 2027
 
 </details>
 
@@ -69,7 +79,7 @@ Student at **42 Barcelona**, in parallel with the **DAM** program at **ITIC BCN*
 <summary><b>HOW I WORK</b></summary>
 <br/>
 
-I'd rather understand a problem than memorize a solution. 42's format reinforces that by design: no classes, no teachers, peer learning and project-based evaluation. The systems & networking background from SMX adds an extra layer of rigor on top — thinking about how a system breaks helps you understand how to build it right.
+I'd rather understand a problem than memorize a solution, and I learn by shipping things people can use. Coming from hardware and networking, I work across the whole system: the Linux server, the database, the API and the interface. AI-assisted development is part of how I work every day (Claude Code, Codex), and I adapt fast to new tools.
 
 </details>
 
@@ -77,15 +87,15 @@ I'd rather understand a problem than memorize a solution. 42's format reinforces
 <summary><b>SYSTEMS & NETWORKS TECHNICIAN — SMX (EDT BCN, 2024–2026)</b></summary>
 <br/>
 
-Technical training focused on systems administration, networking and basic information security — the foundation I'm now building on with a more development- and low-level-oriented track at 42 Barcelona.
+Hardware, networking, operating systems and information security: the foundation I build software on today.
 
 </details>
 
 <details>
-<summary><b>DAM — ITIC BCN (2026–2029)</b></summary>
+<summary><b>DAM — INSTITUT TIC DE BARCELONA (2026–2029)</b></summary>
 <br/>
 
-Multiplatform App Development (DAM), studied in parallel with 42 Barcelona — goes deeper into multiplatform application development on top of the systems and low-level foundation built so far.
+Multiplatform Application Development: object-oriented programming, relational databases, systems, markup languages, enterprise management systems (ERP/CRM) and technical English.
 
 </details>
 
@@ -93,7 +103,14 @@ Multiplatform App Development (DAM), studied in parallel with 42 Barcelona — g
 
 **PROJECTS**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/zexuguo/portfolio)
+| | |
+|---|---|
+| [**Terra Vista**](https://logos-space-apps-2026.vercel.app) | NASA Space Apps Challenge 2026 with team Logos: where on Earth to rehearse a specific Moon or Mars mission. Next.js, Three.js, NASA data. ([code](https://github.com/zexuguo/SpaceApp-Logos)) |
+| [**Clawd**](https://github.com/zexuguo/mascota_esp32/tree/clawd) | Desk hardware for Claude Code: a 2.8″ ESP32-S3 touchscreen that shows what it's doing and approves its permissions. C++, FreeRTOS, Python, Whisper. |
+| [**Granja del Código**](https://granja-codigo.vercel.app) | Learn Java and C by programming a farm drone; code is really compiled and run in a sandbox. 40 levels in 10 worlds. |
+| **Kronos** | More Than A Hack 2027 (Talent Arena): frame-by-frame ball possession from football tracking data with a hidden Markov model and Viterbi. |
+| [**Portfolio**](https://portfolio-eta-flame-qgz8fcktoj.vercel.app) | Next.js, GSAP and View Transitions, in 10 languages. ([code](https://github.com/zexuguo/portfolio)) |
+| [**3D with Blender**](https://github.com/zexuguo/3D-blender) | A steampunk scene and a Python add-on to build its pipes and gears. |
 
 <br/>
 
