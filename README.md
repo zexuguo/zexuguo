@@ -103,6 +103,10 @@ Multiplatform Application Development: object-oriented programming, relational d
 
 **PROJECTS**
 
+<a href="https://portfolio-eta-flame-qgz8fcktoj.vercel.app/en"><img src="assets/desk.webp" width="800" alt="My portfolio open on a laptop, on a wooden desk with a mug" /></a>
+
+<sub>Computer-generated scene: a path tracer written in GLSL. The screen is a real capture of my portfolio.</sub>
+
 | | |
 |---|---|
 | [**Terra Vista**](https://logos-space-apps-2026.vercel.app) | NASA Space Apps Challenge 2026 with team Logos: where on Earth to rehearse a specific Moon or Mars mission. Next.js, Three.js, NASA data. ([code](https://github.com/zexuguo/SpaceApp-Logos)) |
